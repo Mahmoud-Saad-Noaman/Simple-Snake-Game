@@ -1,0 +1,16 @@
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.SnakeGame.resources
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.csproj.GenerateResource.cache
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.AssemblyInfoInputs.cache
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.AssemblyInfo.cs
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.csproj.CoreCompileInputs.cache
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\bin\Debug\net8.0-windows\SimpleSnakeGame.exe
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\bin\Debug\net8.0-windows\SimpleSnakeGame.deps.json
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\bin\Debug\net8.0-windows\SimpleSnakeGame.runtimeconfig.json
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\bin\Debug\net8.0-windows\SimpleSnakeGame.dll
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\bin\Debug\net8.0-windows\SimpleSnakeGame.pdb
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.dll
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\refint\SimpleSnakeGame.dll
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.pdb
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\SimpleSnakeGame.genruntimeconfig.cache
+D:\Projects 2024\SimpleSnakeGame\SimpleSnakeGame\obj\Debug\net8.0-windows\ref\SimpleSnakeGame.dll

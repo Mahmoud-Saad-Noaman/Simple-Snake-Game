@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSnakeGame", "SimpleSnakeGame\SimpleSnakeGame.csproj", "{D999F762-3E10-414A-8A38-AD3A2BC3FCF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D999F762-3E10-414A-8A38-AD3A2BC3FCF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D999F762-3E10-414A-8A38-AD3A2BC3FCF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D999F762-3E10-414A-8A38-AD3A2BC3FCF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D999F762-3E10-414A-8A38-AD3A2BC3FCF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77167BFB-C6C0-41A0-99C1-EFA4F16DE9F8}
+	EndGlobalSection
+EndGlobal
