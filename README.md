@@ -33,11 +33,11 @@ From a terminal, in the repository root:
 
 In Visual Studio: open SimpleSnakeGame.sln and press F5.
 
-Screenshots
+<!-- Screenshots
 -----------
 [TODO: add a screenshot of the game window]
 
-[TODO: add a short GIF of a run, from the first food to game over]
+[TODO: add a short GIF of a run, from the first food to game over] -->
 
 How it plays
 ------------
